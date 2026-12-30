@@ -1,0 +1,5 @@
+[ 2026-12-28 17:31:40,908 ] 74 root - INFO - Read train and test data
+[ 2026-12-28 17:31:40,912 ] 55 root - INFO - Created numerical preprocessing pipeline
+[ 2026-12-28 17:31:40,913 ] 56 root - INFO - Created categorical preprocessing pipeline
+[ 2026-12-28 17:31:40,913 ] 113 root - INFO - Applying preprocessing object on training dataframe
+[ 2026-12-28 17:31:41,368 ] 129 root - INFO - Saved preprocessing object
